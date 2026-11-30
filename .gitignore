@@ -1,14 +1,12 @@
-﻿# DuckDB database — too large for GitHub, share via Google Drive
-*.db
-*.db.wal
-
-# FAISS vector index — regenerate from PDFs
-rag/embeddings/
-
-# Raw data — too large, share via Google Drive
-data/
-
-# Python cache
+# raw downloads (see data/README.md)
+data/*.csv
+data/Airquality_2025/
+data/Charginglocations/
+# RAG artefacts and downloaded PDFs
+notebooks/rag/
+notebooks/*.pdf
+# Python / Jupyter
 __pycache__/
-*.pyc
 .ipynb_checkpoints/
+.venv/
+.DS_Store
