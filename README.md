@@ -84,9 +84,6 @@ barcelona-urban-intelligence/
     └── 06_visualisations.ipynb
 ```
 
-| **Mireia Corrons Alemany** | Visualisations |
-| **Claudia Moliner Calvet** | Data governance and report |
-
 ## Data and licence
 
 All data comes from [Open Data BCN](https://opendata-ajuntament.barcelona.cat/), Ajuntament de Barcelona, 2025 releases. Personal data in complaint texts was masked before any analysis.
