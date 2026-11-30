@@ -6,7 +6,7 @@ Barcelona publishes a lot of open data: citizen complaints, road accidents, air 
 
 This project combines five of those datasets into one database with **one row per district**, and checks each district against the city's own [Urban Mobility Plan 2024–2030 (PMU)](https://www.barcelona.cat/mobilitat/ca/news-and-documents/news/the-new-pmu-2) and the EU ban on new petrol and diesel cars from 2035.
 
-Final project for *Advanced Data Processing and Analysis*, Bachelor in Business Intelligence & Data Analytics, La Salle – Universitat Ramon Llull (2026). Grade: 9.6/10.
+Final project for *Advanced Data Processing and Analysis*, Bachelor in Business Intelligence & Data Analytics, La Salle – Universitat Ramon Llull (2026). Grade: 10/10.
 
 ![Pipeline](images/pipeline.png)
 
@@ -84,12 +84,6 @@ barcelona-urban-intelligence/
     └── 06_visualisations.ipynb
 ```
 
-## Team
-
-| | |
-|---|---|
-| **Zarah Joseph** | Project idea and research questions; data pipeline (bronze, silver, gold) and database design |
-| **Silvia Faro Veltens** | Machine learning and the RAG search assistant |
 | **Mireia Corrons Alemany** | Visualisations |
 | **Claudia Moliner Calvet** | Data governance and report |
 
